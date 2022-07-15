@@ -132,6 +132,11 @@ public abstract class Task<E> implements Poolable {
 		return status;
 	}
 
+	/** Returns the control of this task. */
+	public Task<E> getControl() {
+		return control;
+	}
+
 	/** This method will set a task as this task's control (parent)
 	 * 
 	 * @param control the parent task */
