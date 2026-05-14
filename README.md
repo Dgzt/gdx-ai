@@ -1,5 +1,9 @@
 ![](https://cloud.githubusercontent.com/assets/2366334/4677025/64ae592a-55e2-11e4-8a31-31c2941ff995.png)
 
+### Change compered to libGDX's gdxAI:
+
+- Updated libGDX to 1.14.0: https://github.com/libgdx/gdx-ai/pull/142
+
 [![Jenkins build status](https://libgdx.badlogicgames.com/jenkins/buildStatus/icon?job=gdx-ai&.png)](https://libgdx.badlogicgames.com/jenkins/job/gdx-ai/) (Jenkins)
 
 An artificial intelligence framework, entirely written in Java, for game development with [libGDX](https://github.com/libgdx/libgdx).
